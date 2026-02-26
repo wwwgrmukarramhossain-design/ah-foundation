@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A.H Foundation | Educational Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+    scroll-behavior:smooth;
+}
+
+header{
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+    padding:80px 20px;
+    text-align:center;
+    animation: fadeDown 1.5s ease;
+}
+
+header h1{
+    font-size:48px;
+    font-weight:700;
+}
+
+header p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:#00c6ff;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.4s;
+}
+
+.btn:hover{
+    background:#0072ff;
+    transform:scale(1.05);
+}
+
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:40px;
+    color:#1e3c72;
+}
+
+.about{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    align-items:center;
+}
+
+.about-text{
+    flex:1;
+}
+
+.about-img{
+    flex:1;
+    background:#e3ecff;
+    height:300px;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:600;
+    color:#2a5298;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.contact{
+    background:#1e3c72;
+    color:white;
+    text-align:center;
+    border-radius:20px;
+    padding:50px 20px;
+}
+
+footer{
+    background:#111;
+    color:#aaa;
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+}
+
+@keyframes fadeDown{
+    from{opacity:0; transform:translateY(-30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>A.H Foundation</h1>
+    <p>Educational Hub | Classes Till 12th | All Boards</p>
+    <a href="#contact" class="btn">Enroll Now</a>
+</header>
+
+<section>
+    <h2 class="section-title">About Us</h2>
+    <div class="about">
+        <div class="about-text">
+            <p>
+                A.H Foundation is a trusted coaching centre providing quality education 
+                till Class 12 for all boards. We have subject specialist teachers for 
+                every subject to ensure students get the best guidance.
+            </p>
+            <br>
+            <p>
+                Our classrooms are well-furnished with high quality blue and white benches 
+                and green boards to provide a comfortable and focused learning environment.
+            </p>
+        </div>
+        <div class="about-img">
+            Modern Classroom Environment
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Why Choose Us?</h2>
+    <div class="features">
+        <div class="card">
+            <h3>✔ Subject Specialists</h3>
+            <p>Dedicated teachers for each subject ensuring expert guidance.</p>
+        </div>
+        <div class="card">
+            <h3>✔ High Success Rate</h3>
+            <p>Proven academic results and excellent board performances.</p>
+        </div>
+        <div class="card">
+            <h3>✔ Modern Classrooms</h3>
+            <p>Comfortable benches, green boards and disciplined environment.</p>
+        </div>
+        <div class="card">
+            <h3>✔ All Boards Covered</h3>
+            <p>Complete preparation for all major education boards till Class 12.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact">
+        <h2>Contact Us</h2>
+        <p><strong>Address:</strong> Y-16/1 Kanthal Beria Road, Kolkata - 700018</p>
+        <p><strong>Phone:</strong> 9163593935</p>
+        <br>
+        <a href="tel:9163593935" class="btn">Call Now</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 A.H Foundation | All Rights Reserved
+</footer>
+
+</body>
+</html>
